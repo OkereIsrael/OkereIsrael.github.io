@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Set up Roomlight for iPhone, pair a viewer, test person detection and resolve camera, connection and notification issues.">
+<meta name="theme-color" content="#0a1110">
+<title>Roomlight Support · Camera and viewer for iPhone</title>
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="roomlight.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><nav aria-label="Main"><a class="brand" href="./"><img src="icon.png" width="36" height="36" alt="">Roomlight</a><div><a aria-current="page" href="./">Support</a><a href="privacy/">Privacy</a></div></nav></header>
+<main id="main">
+<section class="hero">
+<div class="intro">
+<p class="tag">Roomlight support</p>
+<h1>Set up your<br>room camera.</h1>
+<p class="lede">Use one iPhone to record when someone enters. Pair a second iPhone to watch live and review clips.</p>
+<div class="actions"><a class="button" href="#setup">Get started <span aria-hidden="true">↓</span></a><a class="quiet" href="#help">Troubleshoot</a></div>
+</div>
+<figure><div class="device"><img src="live.png" alt="Roomlight’s Live tab showing a staged person detection, playback controls and recent activity." width="386" height="840"></div></figure>
+</section>
+<section id="setup" class="block">
+<div class="aside"><p class="tag">First use</p><h2>From preview to your first clip</h2><p>Use iOS 17 or later and set an iPhone passcode. You can record and review clips on the camera phone alone.</p></div>
+<ol>
+<li><h3>Choose Room camera</h3><p>Use a visible spot in a room you control. Get permission from people who may be recorded. Allow camera access and point the rear camera at the entrance. Keep the phone powered and ventilated.</p></li>
+<li><h3>Test the doorway</h3><p>Use the disarmed doorway test and walk into view. Adjust the mount and detection zone if needed. The zone determines when recording starts. Photos and silent clips show the full image.</p></li>
+<li><h3>Pair a viewer</h3><p>Join the same private Wi-Fi network on both phones. Tap the camera’s QR icon and choose <strong>Show pairing code</strong>. On the second iPhone, select <strong>Viewer</strong> and <strong>Scan camera code</strong>. Allow Local Network access on both. Keep the code private.</p></li>
+<li><h3>Arm and check</h3><p>Tap <strong>Arm camera</strong> and authenticate. Wait for <strong>Armed</strong> and a fresh image. Walk through, step out, then check <strong>Activity</strong>. Keep Roomlight open and the camera iPhone unlocked. Use <strong>Dim screen</strong> to reduce brightness.</p></li>
+</ol></section>
+<section id="help" class="block">
+<div class="aside"><p class="tag">Troubleshooting</p><h2>Get back to a live view</h2><p>Test changes while you can reach both phones. Detection and notifications can miss events. Roomlight is not an emergency response service.</p></div>
+<div class="answers">
+<details open><summary>Why does the camera say interrupted?</summary><p>Unlock the camera phone and return to Roomlight. End calls or close other apps using the camera. Check camera permission, available storage and temperature. Tap <strong>Restart camera</strong> if prompted, wait for a fresh preview and arm again. Check the live image on your viewer.</p></details>
+<details><summary>Why can’t I see the room away from home?</summary><p>First confirm the phones connect on home Wi-Fi. For direct Internet viewing, sign into iCloud with the same Apple Account on both phones and enable <strong>Settings → Internet viewing</strong> in Roomlight on both. Leave the camera open and armed. Turn off Wi-Fi on the viewer and allow time to connect.</p><p>Some networks block direct connections. The public app has no video relay. Try another network, use an existing private network such as Tailscale, or review completed iCloud backups if enabled in advance. A stored image is not a live view.</p></details>
+<details><summary>How do I turn on photo alerts?</summary><p>Use the same Apple Account and enable <strong>Back up &amp; send alerts</strong> on the camera and <strong>Entry photos &amp; alerts</strong> on the viewer. Allow notifications and check Focus settings and iCloud storage. Choose <strong>When Unlocked</strong> for notification previews. Test with the viewer locked.</p><p>Tap an entry alert to open the matching event when available. Apple may delay delivery. A photo may arrive before the video finishes uploading.</p></details>
+<details><summary>What does “Unusual activity” mean?</summary><p>The detection fell within your selected watch hours. The default is all day while armed. Change the schedule and repeat grouping in <strong>Settings → Smart alerts</strong>. Roomlight detects people without identifying them.</p></details>
+<details><summary>Where are my recordings?</summary><p>Open <strong>Activity</strong> and check the source, date and filters. The camera removes older unpinned clips at its storage limit. Pin important originals or keep a separate copy offline. iCloud rotates up to 20 recording backups and 20 entry previews separately. Vault copies stay until removed.</p></details>
+<details><summary>How do I revoke access or delete copies?</summary><p>On the camera, open the QR panel and choose <strong>Revoke viewer access</strong>. That invalidates the pairing code. Check your Apple Account separately. Delete camera, offline and Vault copies in their respective players. To remove recent cloud backups, turn off backup on the camera and choose <strong>Clear recent iCloud backups</strong>. Exported files and shared copies are separate.</p></details>
+</div></section>
+<section id="contact" class="contact"><div><p class="tag">Contact support</p><h2>Still need help?</h2><p>Include your iPhone model, iOS version, Roomlight build and the message you see. Leave out pairing codes, passwords and private footage.</p></div>
+<a class="button" href="mailto:gatherschedule@gmail.com?subject=Roomlight%20support">gatherschedule@gmail.com <span aria-hidden="true">↗</span></a></section>
+</main>
+<footer><span>© 2026 Israel Okere</span><a href="privacy/">Privacy policy</a></footer>
+</body>
+</html>
